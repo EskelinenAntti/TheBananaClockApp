@@ -2,8 +2,6 @@
 
 A web app for creating countdowns and progress bar timers without going bananas!
 
-Available at https://bananaclock.vercel.app
-
 ## Highlights
 
 - NextJs / Tailwind / Shadcn
